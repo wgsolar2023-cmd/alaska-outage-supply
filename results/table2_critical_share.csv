@@ -1,0 +1,13 @@
+Critical load (% of plant load),Option,Reserve floor,Summer 24 h (%),Summer 72 h (%),Winter 4 h (%),Winter 8 h (%)
+10,2x/2h,No floor (dispatch of [21]),43.4,41.7,2.9,10.0
+10,2x/2h,"90% Nov–Mar, 40% Apr–Oct",90.4,83.7,100.0,100.0
+10,3x/4h,No floor (dispatch of [21]),58.6,58.6,6.0,13.5
+10,3x/4h,"90% Nov–Mar, 40% Apr–Oct",99.9,98.3,100.0,100.0
+25,2x/2h,No floor (dispatch of [21]),5.2,0.6,0.2,3.6
+25,2x/2h,"90% Nov–Mar, 40% Apr–Oct",14.6,1.5,99.8,27.7
+25,3x/4h,No floor (dispatch of [21]),39.4,34.2,2.7,6.9
+25,3x/4h,"90% Nov–Mar, 40% Apr–Oct",79.5,63.8,100.0,100.0
+50,2x/2h,No floor (dispatch of [21]),0.0,0.0,0.0,0.6
+50,2x/2h,"90% Nov–Mar, 40% Apr–Oct",0.0,0.0,9.1,3.2
+50,3x/4h,No floor (dispatch of [21]),1.4,0.0,0.6,2.6
+50,3x/4h,"90% Nov–Mar, 40% Apr–Oct",8.5,0.0,99.8,25.4

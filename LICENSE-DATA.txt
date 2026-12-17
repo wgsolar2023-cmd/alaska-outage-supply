@@ -1,0 +1,9 @@
+The files in results/ and figures/ and the csv files in code/ are (c) 2026 Gang Wang and are
+licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Values transcribed or read from third-party publications remain attributed to their sources,
+which are cited in the manuscript: the billing readings of two energy audits in
+code/run_v13_checks.py, the generator readings in code/run_v21_insample.py, the chart values in
+results/noatak_event_*.csv and the daily profile of Kiana in results/kiana_shape_check.csv.
+For these values this note takes precedence over the MIT licence of the scripts.

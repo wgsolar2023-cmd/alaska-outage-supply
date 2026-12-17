@@ -1,0 +1,2 @@
+start_h,duration_h,energy_out_kWh,mean_kW,soc_before,soc_min,recharge_h,energy_in_kWh,recharge_mean_kW,load_before_kW
+17.45,1.05,435.27,416.1,74.11,9.55,25.29,361.97,14.32,387.49

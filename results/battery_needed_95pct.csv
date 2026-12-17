@@ -1,0 +1,709 @@
+community,share,mode,season,E4,E8,E24,E72
+Akhiok,0.1,bat,summer,1,2,3,8.0
+Akhiok,0.1,bat,winter,1,2,4,12.0
+Akhiok,0.1,charge,summer,1,1,2,3.0
+Akhiok,0.1,charge,winter,1,2,4,12.0
+Akhiok,0.25,bat,summer,2,3,8,24.0
+Akhiok,0.25,bat,winter,2,4,12,36.0
+Akhiok,0.25,charge,summer,2,2,6,12.0
+Akhiok,0.25,charge,winter,2,4,12,36.0
+Akhiok,0.5,bat,summer,3,6,16,48.0
+Akhiok,0.5,bat,winter,4,8,24,inf
+Akhiok,0.5,charge,summer,3,6,12,36.0
+Akhiok,0.5,charge,winter,4,8,24,inf
+Anaktuvuk Pass,0.1,bat,summer,1,1,3,8.0
+Anaktuvuk Pass,0.1,bat,winter,1,2,4,12.0
+Anaktuvuk Pass,0.1,charge,summer,1,1,2,2.0
+Anaktuvuk Pass,0.1,charge,winter,1,2,4,12.0
+Anaktuvuk Pass,0.25,bat,summer,2,3,6,24.0
+Anaktuvuk Pass,0.25,bat,winter,2,3,8,24.0
+Anaktuvuk Pass,0.25,charge,summer,1,2,4,12.0
+Anaktuvuk Pass,0.25,charge,winter,2,3,8,24.0
+Anaktuvuk Pass,0.5,bat,summer,3,6,12,36.0
+Anaktuvuk Pass,0.5,bat,winter,3,6,16,48.0
+Anaktuvuk Pass,0.5,charge,summer,2,4,12,24.0
+Anaktuvuk Pass,0.5,charge,winter,3,6,16,48.0
+Angoon,0.1,bat,summer,1,1,3,8.0
+Angoon,0.1,bat,winter,1,2,4,12.0
+Angoon,0.1,charge,summer,1,1,2,4.0
+Angoon,0.1,charge,winter,1,2,3,8.0
+Angoon,0.25,bat,summer,2,3,8,24.0
+Angoon,0.25,bat,winter,2,3,8,24.0
+Angoon,0.25,charge,summer,2,2,6,12.0
+Angoon,0.25,charge,winter,2,3,8,24.0
+Angoon,0.5,bat,summer,3,6,16,48.0
+Angoon,0.5,bat,winter,3,6,16,48.0
+Angoon,0.5,charge,summer,3,6,12,36.0
+Angoon,0.5,charge,winter,3,6,16,48.0
+Aniak,0.1,bat,summer,1,1,3,8.0
+Aniak,0.1,bat,winter,1,2,4,12.0
+Aniak,0.1,charge,summer,1,1,2,3.0
+Aniak,0.1,charge,winter,1,2,3,12.0
+Aniak,0.25,bat,summer,2,3,6,24.0
+Aniak,0.25,bat,winter,2,3,8,24.0
+Aniak,0.25,charge,summer,1,2,4,12.0
+Aniak,0.25,charge,winter,2,3,8,24.0
+Aniak,0.5,bat,summer,3,6,12,36.0
+Aniak,0.5,bat,winter,3,6,16,48.0
+Aniak,0.5,charge,summer,2,4,12,36.0
+Aniak,0.5,charge,winter,3,6,16,48.0
+Atqasuk,0.1,bat,summer,1,2,3,12.0
+Atqasuk,0.1,bat,winter,1,1,3,12.0
+Atqasuk,0.1,charge,summer,1,1,2,4.0
+Atqasuk,0.1,charge,winter,1,1,3,12.0
+Atqasuk,0.25,bat,summer,2,3,8,24.0
+Atqasuk,0.25,bat,winter,2,3,8,24.0
+Atqasuk,0.25,charge,summer,2,3,6,16.0
+Atqasuk,0.25,charge,winter,2,3,8,24.0
+Atqasuk,0.5,bat,summer,3,6,16,48.0
+Atqasuk,0.5,bat,winter,3,6,16,48.0
+Atqasuk,0.5,charge,summer,3,6,16,36.0
+Atqasuk,0.5,charge,winter,3,6,16,48.0
+Bettles,0.1,bat,summer,1,1,3,8.0
+Bettles,0.1,bat,winter,1,2,4,12.0
+Bettles,0.1,charge,summer,1,1,2,3.0
+Bettles,0.1,charge,winter,1,2,4,12.0
+Bettles,0.25,bat,summer,2,3,6,16.0
+Bettles,0.25,bat,winter,2,4,12,36.0
+Bettles,0.25,charge,summer,1,2,4,12.0
+Bettles,0.25,charge,winter,2,4,12,24.0
+Bettles,0.5,bat,summer,3,6,12,36.0
+Bettles,0.5,bat,winter,4,8,24,inf
+Bettles,0.5,charge,summer,2,4,12,24.0
+Bettles,0.5,charge,winter,4,8,24,48.0
+Brevig Mission,0.1,bat,summer,1,1,3,8.0
+Brevig Mission,0.1,bat,winter,1,2,4,12.0
+Brevig Mission,0.1,charge,summer,1,1,2,3.0
+Brevig Mission,0.1,charge,winter,1,2,4,12.0
+Brevig Mission,0.25,bat,summer,2,3,8,24.0
+Brevig Mission,0.25,bat,winter,2,3,8,24.0
+Brevig Mission,0.25,charge,summer,1,2,6,12.0
+Brevig Mission,0.25,charge,winter,2,3,8,24.0
+Brevig Mission,0.5,bat,summer,3,6,16,36.0
+Brevig Mission,0.5,bat,winter,4,6,16,48.0
+Brevig Mission,0.5,charge,summer,2,4,12,36.0
+Brevig Mission,0.5,charge,winter,4,6,16,48.0
+Central,0.1,bat,summer,1,2,3,12.0
+Central,0.1,bat,winter,1,2,4,12.0
+Central,0.1,charge,summer,1,1,2,2.0
+Central,0.1,charge,winter,1,2,4,12.0
+Central,0.25,bat,summer,2,3,8,24.0
+Central,0.25,bat,winter,2,4,8,24.0
+Central,0.25,charge,summer,2,3,6,12.0
+Central,0.25,charge,winter,2,4,8,24.0
+Central,0.5,bat,summer,3,6,16,48.0
+Central,0.5,bat,winter,4,8,16,48.0
+Central,0.5,charge,summer,3,6,12,36.0
+Central,0.5,charge,winter,4,8,16,48.0
+Chenega,0.1,bat,summer,1,2,3,8.0
+Chenega,0.1,bat,winter,1,2,4,12.0
+Chenega,0.1,charge,summer,1,1,2,3.0
+Chenega,0.1,charge,winter,1,2,3,12.0
+Chenega,0.25,bat,summer,2,3,8,24.0
+Chenega,0.25,bat,winter,2,4,8,24.0
+Chenega,0.25,charge,summer,2,3,6,12.0
+Chenega,0.25,charge,winter,2,4,8,24.0
+Chenega,0.5,bat,summer,4,6,16,48.0
+Chenega,0.5,bat,winter,4,8,16,48.0
+Chenega,0.5,charge,summer,3,6,12,36.0
+Chenega,0.5,charge,winter,4,8,16,48.0
+Chitina,0.1,bat,summer,1,2,4,12.0
+Chitina,0.1,bat,winter,1,2,3,12.0
+Chitina,0.1,charge,summer,1,1,2,3.0
+Chitina,0.1,charge,winter,1,2,3,8.0
+Chitina,0.25,bat,summer,2,4,8,24.0
+Chitina,0.25,bat,winter,2,4,8,24.0
+Chitina,0.25,charge,summer,2,3,6,12.0
+Chitina,0.25,charge,winter,2,4,8,24.0
+Chitina,0.5,bat,summer,4,8,16,48.0
+Chitina,0.5,bat,winter,4,8,16,48.0
+Chitina,0.5,charge,summer,4,6,12,36.0
+Chitina,0.5,charge,winter,4,8,16,48.0
+Chuathbaluk,0.1,bat,summer,1,1,3,8.0
+Chuathbaluk,0.1,bat,winter,1,2,4,12.0
+Chuathbaluk,0.1,charge,summer,1,1,2,3.0
+Chuathbaluk,0.1,charge,winter,1,2,4,12.0
+Chuathbaluk,0.25,bat,summer,2,3,6,16.0
+Chuathbaluk,0.25,bat,winter,2,4,12,36.0
+Chuathbaluk,0.25,charge,summer,1,2,4,12.0
+Chuathbaluk,0.25,charge,winter,2,4,12,24.0
+Chuathbaluk,0.5,bat,summer,3,6,12,36.0
+Chuathbaluk,0.5,bat,winter,4,8,24,inf
+Chuathbaluk,0.5,charge,summer,2,4,12,24.0
+Chuathbaluk,0.5,charge,winter,4,8,24,inf
+Crooked Creek,0.1,bat,summer,1,1,3,8.0
+Crooked Creek,0.1,bat,winter,1,2,4,12.0
+Crooked Creek,0.1,charge,summer,1,1,2,3.0
+Crooked Creek,0.1,charge,winter,1,2,3,12.0
+Crooked Creek,0.25,bat,summer,2,3,8,24.0
+Crooked Creek,0.25,bat,winter,2,4,8,24.0
+Crooked Creek,0.25,charge,summer,2,2,6,12.0
+Crooked Creek,0.25,charge,winter,2,4,8,24.0
+Crooked Creek,0.5,bat,summer,3,6,16,48.0
+Crooked Creek,0.5,bat,winter,4,8,16,48.0
+Crooked Creek,0.5,charge,summer,3,6,12,36.0
+Crooked Creek,0.5,charge,winter,4,8,16,48.0
+Diomede,0.1,bat,summer,1,1,3,8.0
+Diomede,0.1,bat,winter,1,2,3,12.0
+Diomede,0.1,charge,summer,1,1,1,2.0
+Diomede,0.1,charge,winter,1,2,3,12.0
+Diomede,0.25,bat,summer,2,3,6,24.0
+Diomede,0.25,bat,winter,2,3,8,24.0
+Diomede,0.25,charge,summer,1,2,4,12.0
+Diomede,0.25,charge,winter,2,3,8,24.0
+Diomede,0.5,bat,summer,3,6,12,36.0
+Diomede,0.5,bat,winter,4,6,16,48.0
+Diomede,0.5,charge,summer,2,4,12,24.0
+Diomede,0.5,charge,winter,4,6,16,48.0
+Eek,0.1,bat,summer,1,1,3,8.0
+Eek,0.1,bat,winter,1,2,4,12.0
+Eek,0.1,charge,summer,1,1,2,3.0
+Eek,0.1,charge,winter,1,2,4,12.0
+Eek,0.25,bat,summer,2,3,6,24.0
+Eek,0.25,bat,winter,2,4,12,36.0
+Eek,0.25,charge,summer,1,2,4,12.0
+Eek,0.25,charge,winter,2,3,8,24.0
+Eek,0.5,bat,summer,3,6,12,36.0
+Eek,0.5,bat,winter,4,8,24,inf
+Eek,0.5,charge,summer,2,4,12,36.0
+Eek,0.5,charge,winter,4,8,16,48.0
+Egegik,0.1,bat,summer,1,2,6,16.0
+Egegik,0.1,bat,winter,1,1,3,8.0
+Egegik,0.1,charge,summer,1,2,3,6.0
+Egegik,0.1,charge,winter,1,1,2,6.0
+Egegik,0.25,bat,summer,3,6,12,36.0
+Egegik,0.25,bat,winter,2,3,6,24.0
+Egegik,0.25,charge,summer,2,4,12,24.0
+Egegik,0.25,charge,winter,2,2,6,16.0
+Egegik,0.5,bat,summer,6,12,24,inf
+Egegik,0.5,bat,winter,3,6,12,36.0
+Egegik,0.5,charge,summer,6,8,24,inf
+Egegik,0.5,charge,winter,3,4,12,36.0
+Galena,0.1,bat,summer,1,1,2,6.0
+Galena,0.1,bat,winter,1,2,4,12.0
+Galena,0.1,charge,summer,1,1,2,3.0
+Galena,0.1,charge,winter,1,2,4,12.0
+Galena,0.25,bat,summer,1,2,6,16.0
+Galena,0.25,bat,winter,2,3,12,36.0
+Galena,0.25,charge,summer,1,2,4,8.0
+Galena,0.25,charge,winter,2,3,12,24.0
+Galena,0.5,bat,summer,2,4,12,36.0
+Galena,0.5,bat,winter,3,6,24,inf
+Galena,0.5,charge,summer,2,4,8,24.0
+Galena,0.5,charge,winter,3,6,24,inf
+Golovin,0.1,bat,summer,1,1,3,8.0
+Golovin,0.1,bat,winter,1,2,4,12.0
+Golovin,0.1,charge,summer,1,1,2,3.0
+Golovin,0.1,charge,winter,1,2,4,12.0
+Golovin,0.25,bat,summer,2,3,6,24.0
+Golovin,0.25,bat,winter,2,3,8,24.0
+Golovin,0.25,charge,summer,1,2,4,12.0
+Golovin,0.25,charge,winter,2,3,8,24.0
+Golovin,0.5,bat,summer,3,6,12,36.0
+Golovin,0.5,bat,winter,3,6,16,48.0
+Golovin,0.5,charge,summer,2,4,12,36.0
+Golovin,0.5,charge,winter,3,6,16,48.0
+Goodnews Bay,0.1,bat,summer,1,1,3,8.0
+Goodnews Bay,0.1,bat,winter,1,2,4,12.0
+Goodnews Bay,0.1,charge,summer,1,1,2,2.0
+Goodnews Bay,0.1,charge,winter,1,2,3,12.0
+Goodnews Bay,0.25,bat,summer,2,3,6,24.0
+Goodnews Bay,0.25,bat,winter,3,4,12,36.0
+Goodnews Bay,0.25,charge,summer,1,2,4,12.0
+Goodnews Bay,0.25,charge,winter,2,4,8,24.0
+Goodnews Bay,0.5,bat,summer,3,6,12,36.0
+Goodnews Bay,0.5,bat,winter,6,8,24,inf
+Goodnews Bay,0.5,charge,summer,3,4,12,24.0
+Goodnews Bay,0.5,charge,winter,4,8,16,48.0
+Healy Lake,0.1,bat,summer,1,1,3,8.0
+Healy Lake,0.1,bat,winter,1,2,4,12.0
+Healy Lake,0.1,charge,summer,1,1,2,2.0
+Healy Lake,0.1,charge,winter,1,2,4,12.0
+Healy Lake,0.25,bat,summer,2,3,6,24.0
+Healy Lake,0.25,bat,winter,2,4,12,36.0
+Healy Lake,0.25,charge,summer,1,2,4,8.0
+Healy Lake,0.25,charge,winter,2,4,12,36.0
+Healy Lake,0.5,bat,summer,3,6,12,36.0
+Healy Lake,0.5,bat,winter,4,8,24,inf
+Healy Lake,0.5,charge,summer,3,4,12,24.0
+Healy Lake,0.5,charge,winter,4,8,24,inf
+Kaktovik,0.1,bat,summer,1,1,3,8.0
+Kaktovik,0.1,bat,winter,1,2,4,12.0
+Kaktovik,0.1,charge,summer,1,1,2,3.0
+Kaktovik,0.1,charge,winter,1,2,4,12.0
+Kaktovik,0.25,bat,summer,2,3,6,24.0
+Kaktovik,0.25,bat,winter,2,3,8,24.0
+Kaktovik,0.25,charge,summer,1,2,6,12.0
+Kaktovik,0.25,charge,winter,2,3,8,24.0
+Kaktovik,0.5,bat,summer,3,6,12,36.0
+Kaktovik,0.5,bat,winter,3,6,16,48.0
+Kaktovik,0.5,charge,summer,3,4,12,36.0
+Kaktovik,0.5,charge,winter,3,6,16,48.0
+Karluk,0.1,bat,summer,1,2,3,8.0
+Karluk,0.1,bat,winter,1,2,4,12.0
+Karluk,0.1,charge,summer,1,1,2,3.0
+Karluk,0.1,charge,winter,1,2,3,8.0
+Karluk,0.25,bat,summer,2,3,8,24.0
+Karluk,0.25,bat,winter,2,4,12,36.0
+Karluk,0.25,charge,summer,2,2,6,12.0
+Karluk,0.25,charge,winter,2,4,8,24.0
+Karluk,0.5,bat,summer,3,6,16,48.0
+Karluk,0.5,bat,winter,4,8,24,inf
+Karluk,0.5,charge,summer,3,6,12,36.0
+Karluk,0.5,charge,winter,4,8,16,48.0
+Kiana,0.1,bat,summer,1,1,3,8.0
+Kiana,0.1,bat,winter,1,2,4,12.0
+Kiana,0.1,charge,summer,1,1,2,2.0
+Kiana,0.1,charge,winter,1,2,4,12.0
+Kiana,0.25,bat,summer,2,2,6,16.0
+Kiana,0.25,bat,winter,2,4,12,36.0
+Kiana,0.25,charge,summer,1,2,4,12.0
+Kiana,0.25,charge,winter,2,4,12,24.0
+Kiana,0.5,bat,summer,3,4,12,36.0
+Kiana,0.5,bat,winter,4,8,24,inf
+Kiana,0.5,charge,summer,2,4,12,24.0
+Kiana,0.5,charge,winter,4,8,24,48.0
+Kivalina,0.1,bat,summer,1,1,3,8.0
+Kivalina,0.1,bat,winter,1,2,4,12.0
+Kivalina,0.1,charge,summer,1,1,1,2.0
+Kivalina,0.1,charge,winter,1,2,4,12.0
+Kivalina,0.25,bat,summer,1,2,6,16.0
+Kivalina,0.25,bat,winter,2,4,12,36.0
+Kivalina,0.25,charge,summer,1,2,4,8.0
+Kivalina,0.25,charge,winter,2,4,12,24.0
+Kivalina,0.5,bat,summer,2,4,12,36.0
+Kivalina,0.5,bat,winter,4,8,24,inf
+Kivalina,0.5,charge,summer,2,4,8,24.0
+Kivalina,0.5,charge,winter,4,8,24,inf
+Koliganek,0.1,bat,summer,1,1,3,8.0
+Koliganek,0.1,bat,winter,1,1,3,12.0
+Koliganek,0.1,charge,summer,1,1,2,3.0
+Koliganek,0.1,charge,winter,1,1,3,8.0
+Koliganek,0.25,bat,summer,2,3,6,24.0
+Koliganek,0.25,bat,winter,2,3,8,24.0
+Koliganek,0.25,charge,summer,1,2,6,12.0
+Koliganek,0.25,charge,winter,2,3,8,24.0
+Koliganek,0.5,bat,summer,3,6,12,36.0
+Koliganek,0.5,bat,winter,3,6,16,48.0
+Koliganek,0.5,charge,summer,2,4,12,36.0
+Koliganek,0.5,charge,winter,3,6,16,48.0
+Kotlik,0.1,bat,summer,1,1,3,8.0
+Kotlik,0.1,bat,winter,1,2,4,12.0
+Kotlik,0.1,charge,summer,1,1,2,3.0
+Kotlik,0.1,charge,winter,1,2,3,12.0
+Kotlik,0.25,bat,summer,2,3,6,24.0
+Kotlik,0.25,bat,winter,2,3,12,24.0
+Kotlik,0.25,charge,summer,1,2,4,12.0
+Kotlik,0.25,charge,winter,2,3,8,24.0
+Kotlik,0.5,bat,summer,3,6,12,36.0
+Kotlik,0.5,bat,winter,4,6,24,48.0
+Kotlik,0.5,charge,summer,2,4,12,36.0
+Kotlik,0.5,charge,winter,4,6,16,48.0
+Koyuk,0.1,bat,summer,1,1,3,8.0
+Koyuk,0.1,bat,winter,1,2,4,12.0
+Koyuk,0.1,charge,summer,1,1,2,3.0
+Koyuk,0.1,charge,winter,1,2,4,12.0
+Koyuk,0.25,bat,summer,2,3,6,24.0
+Koyuk,0.25,bat,winter,2,4,12,36.0
+Koyuk,0.25,charge,summer,1,2,4,12.0
+Koyuk,0.25,charge,winter,2,4,8,24.0
+Koyuk,0.5,bat,summer,3,6,12,36.0
+Koyuk,0.5,bat,winter,4,8,24,inf
+Koyuk,0.5,charge,summer,3,4,12,24.0
+Koyuk,0.5,charge,winter,4,8,16,48.0
+Koyukuk,0.1,bat,summer,1,1,3,8.0
+Koyukuk,0.1,bat,winter,1,1,3,8.0
+Koyukuk,0.1,charge,summer,1,1,2,3.0
+Koyukuk,0.1,charge,winter,1,1,3,8.0
+Koyukuk,0.25,bat,summer,1,2,6,24.0
+Koyukuk,0.25,bat,winter,2,3,8,24.0
+Koyukuk,0.25,charge,summer,1,2,6,12.0
+Koyukuk,0.25,charge,winter,2,3,8,24.0
+Koyukuk,0.5,bat,summer,2,4,12,36.0
+Koyukuk,0.5,bat,winter,3,6,16,48.0
+Koyukuk,0.5,charge,summer,2,4,12,36.0
+Koyukuk,0.5,charge,winter,3,6,16,48.0
+Kwethluk,0.1,bat,summer,1,1,3,8.0
+Kwethluk,0.1,bat,winter,1,2,4,12.0
+Kwethluk,0.1,charge,summer,1,1,2,3.0
+Kwethluk,0.1,charge,winter,1,2,3,8.0
+Kwethluk,0.25,bat,summer,2,3,6,24.0
+Kwethluk,0.25,bat,winter,2,4,8,24.0
+Kwethluk,0.25,charge,summer,2,2,6,12.0
+Kwethluk,0.25,charge,winter,2,3,8,24.0
+Kwethluk,0.5,bat,summer,3,6,12,36.0
+Kwethluk,0.5,bat,winter,4,8,16,48.0
+Kwethluk,0.5,charge,summer,3,4,12,36.0
+Kwethluk,0.5,charge,winter,4,8,16,48.0
+Levelock,0.1,bat,summer,1,1,3,8.0
+Levelock,0.1,bat,winter,1,2,4,12.0
+Levelock,0.1,charge,summer,1,1,2,3.0
+Levelock,0.1,charge,winter,1,2,3,8.0
+Levelock,0.25,bat,summer,2,2,6,24.0
+Levelock,0.25,bat,winter,2,4,12,36.0
+Levelock,0.25,charge,summer,1,2,4,12.0
+Levelock,0.25,charge,winter,2,3,8,24.0
+Levelock,0.5,bat,summer,3,4,12,36.0
+Levelock,0.5,bat,winter,4,8,24,inf
+Levelock,0.5,charge,summer,2,4,12,24.0
+Levelock,0.5,charge,winter,4,8,24,48.0
+Marshall,0.1,bat,summer,1,1,3,8.0
+Marshall,0.1,bat,winter,1,2,4,12.0
+Marshall,0.1,charge,summer,1,1,2,3.0
+Marshall,0.1,charge,winter,1,2,3,12.0
+Marshall,0.25,bat,summer,2,3,6,24.0
+Marshall,0.25,bat,winter,2,4,8,24.0
+Marshall,0.25,charge,summer,1,2,6,12.0
+Marshall,0.25,charge,winter,2,3,8,24.0
+Marshall,0.5,bat,summer,3,6,12,36.0
+Marshall,0.5,bat,winter,4,8,16,48.0
+Marshall,0.5,charge,summer,3,4,12,36.0
+Marshall,0.5,charge,winter,4,6,16,48.0
+McGrath,0.1,bat,summer,1,1,3,8.0
+McGrath,0.1,bat,winter,1,2,4,12.0
+McGrath,0.1,charge,summer,1,1,2,3.0
+McGrath,0.1,charge,winter,1,2,3,12.0
+McGrath,0.25,bat,summer,2,3,6,24.0
+McGrath,0.25,bat,winter,2,3,8,24.0
+McGrath,0.25,charge,summer,1,2,6,12.0
+McGrath,0.25,charge,winter,2,3,8,24.0
+McGrath,0.5,bat,summer,3,6,12,36.0
+McGrath,0.5,bat,winter,4,6,16,48.0
+McGrath,0.5,charge,summer,3,4,12,36.0
+McGrath,0.5,charge,winter,4,6,16,48.0
+Napaskiak,0.1,bat,summer,1,1,3,8.0
+Napaskiak,0.1,bat,winter,1,2,4,12.0
+Napaskiak,0.1,charge,summer,1,1,2,3.0
+Napaskiak,0.1,charge,winter,1,2,3,8.0
+Napaskiak,0.25,bat,summer,2,3,6,24.0
+Napaskiak,0.25,bat,winter,2,4,8,24.0
+Napaskiak,0.25,charge,summer,2,2,6,12.0
+Napaskiak,0.25,charge,winter,2,3,8,24.0
+Napaskiak,0.5,bat,summer,3,6,12,36.0
+Napaskiak,0.5,bat,winter,4,8,16,48.0
+Napaskiak,0.5,charge,summer,3,4,12,36.0
+Napaskiak,0.5,charge,winter,4,8,16,48.0
+Nelson Lagoon,0.1,bat,summer,1,2,3,8.0
+Nelson Lagoon,0.1,bat,winter,1,2,4,12.0
+Nelson Lagoon,0.1,charge,summer,1,1,2,3.0
+Nelson Lagoon,0.1,charge,winter,1,2,3,8.0
+Nelson Lagoon,0.25,bat,summer,2,3,8,24.0
+Nelson Lagoon,0.25,bat,winter,2,4,8,24.0
+Nelson Lagoon,0.25,charge,summer,2,3,6,12.0
+Nelson Lagoon,0.25,charge,winter,2,4,8,24.0
+Nelson Lagoon,0.5,bat,summer,4,6,16,48.0
+Nelson Lagoon,0.5,bat,winter,4,8,16,48.0
+Nelson Lagoon,0.5,charge,summer,3,6,12,36.0
+Nelson Lagoon,0.5,charge,winter,4,8,16,48.0
+New Stuyahok,0.1,bat,summer,1,1,3,8.0
+New Stuyahok,0.1,bat,winter,1,2,3,12.0
+New Stuyahok,0.1,charge,summer,1,1,2,3.0
+New Stuyahok,0.1,charge,winter,1,2,3,8.0
+New Stuyahok,0.25,bat,summer,2,3,6,24.0
+New Stuyahok,0.25,bat,winter,2,3,8,24.0
+New Stuyahok,0.25,charge,summer,1,2,4,12.0
+New Stuyahok,0.25,charge,winter,2,3,8,24.0
+New Stuyahok,0.5,bat,summer,3,6,12,36.0
+New Stuyahok,0.5,bat,winter,3,6,16,48.0
+New Stuyahok,0.5,charge,summer,2,4,12,36.0
+New Stuyahok,0.5,charge,winter,3,6,16,48.0
+Northway,0.1,bat,summer,1,1,3,8.0
+Northway,0.1,bat,winter,1,2,4,12.0
+Northway,0.1,charge,summer,1,1,1,2.0
+Northway,0.1,charge,winter,1,2,4,12.0
+Northway,0.25,bat,summer,1,2,6,16.0
+Northway,0.25,bat,winter,2,4,12,36.0
+Northway,0.25,charge,summer,1,2,3,6.0
+Northway,0.25,charge,winter,2,4,12,36.0
+Northway,0.5,bat,summer,2,4,12,36.0
+Northway,0.5,bat,winter,4,8,24,inf
+Northway,0.5,charge,summer,2,4,8,16.0
+Northway,0.5,charge,winter,4,8,24,inf
+Old Harbor,0.1,bat,summer,1,1,3,8.0
+Old Harbor,0.1,bat,winter,1,2,4,12.0
+Old Harbor,0.1,charge,summer,1,1,2,3.0
+Old Harbor,0.1,charge,winter,1,2,3,8.0
+Old Harbor,0.25,bat,summer,2,3,8,24.0
+Old Harbor,0.25,bat,winter,2,3,8,24.0
+Old Harbor,0.25,charge,summer,2,2,6,12.0
+Old Harbor,0.25,charge,winter,2,3,8,24.0
+Old Harbor,0.5,bat,summer,3,6,16,48.0
+Old Harbor,0.5,bat,winter,4,6,16,48.0
+Old Harbor,0.5,charge,summer,3,4,12,36.0
+Old Harbor,0.5,charge,winter,4,6,16,48.0
+Pedro Bay,0.1,bat,summer,1,2,4,12.0
+Pedro Bay,0.1,bat,winter,1,2,3,12.0
+Pedro Bay,0.1,charge,summer,1,1,2,4.0
+Pedro Bay,0.1,charge,winter,1,2,3,8.0
+Pedro Bay,0.25,bat,summer,2,4,12,24.0
+Pedro Bay,0.25,bat,winter,2,4,8,24.0
+Pedro Bay,0.25,charge,summer,2,3,6,16.0
+Pedro Bay,0.25,charge,winter,2,3,8,24.0
+Pedro Bay,0.5,bat,summer,4,8,24,48.0
+Pedro Bay,0.5,bat,winter,4,8,16,48.0
+Pedro Bay,0.5,charge,summer,4,6,16,36.0
+Pedro Bay,0.5,charge,winter,4,8,16,48.0
+Pilot Station,0.1,bat,summer,1,1,3,8.0
+Pilot Station,0.1,bat,winter,1,2,4,12.0
+Pilot Station,0.1,charge,summer,1,1,2,3.0
+Pilot Station,0.1,charge,winter,1,2,4,12.0
+Pilot Station,0.25,bat,summer,1,2,6,16.0
+Pilot Station,0.25,bat,winter,2,3,12,36.0
+Pilot Station,0.25,charge,summer,1,2,4,12.0
+Pilot Station,0.25,charge,winter,2,3,8,24.0
+Pilot Station,0.5,bat,summer,2,4,12,36.0
+Pilot Station,0.5,bat,winter,4,6,24,inf
+Pilot Station,0.5,charge,summer,2,4,12,24.0
+Pilot Station,0.5,charge,winter,4,6,16,48.0
+Point Hope,0.1,bat,summer,1,2,3,12.0
+Point Hope,0.1,bat,winter,1,2,3,12.0
+Point Hope,0.1,charge,summer,1,1,2,3.0
+Point Hope,0.1,charge,winter,1,2,3,12.0
+Point Hope,0.25,bat,summer,2,3,8,24.0
+Point Hope,0.25,bat,winter,2,3,8,24.0
+Point Hope,0.25,charge,summer,2,3,6,12.0
+Point Hope,0.25,charge,winter,2,3,8,24.0
+Point Hope,0.5,bat,summer,3,6,16,48.0
+Point Hope,0.5,bat,winter,3,6,16,48.0
+Point Hope,0.5,charge,summer,3,6,12,36.0
+Point Hope,0.5,charge,winter,3,6,16,48.0
+Point Lay,0.1,bat,summer,1,1,3,8.0
+Point Lay,0.1,bat,winter,1,2,4,12.0
+Point Lay,0.1,charge,summer,1,1,2,3.0
+Point Lay,0.1,charge,winter,1,2,4,12.0
+Point Lay,0.25,bat,summer,2,3,6,24.0
+Point Lay,0.25,bat,winter,2,3,8,24.0
+Point Lay,0.25,charge,summer,1,2,4,12.0
+Point Lay,0.25,charge,winter,2,3,8,24.0
+Point Lay,0.5,bat,summer,3,6,12,36.0
+Point Lay,0.5,bat,winter,3,6,16,48.0
+Point Lay,0.5,charge,summer,2,4,12,36.0
+Point Lay,0.5,charge,winter,3,6,16,48.0
+Port Alsworth,0.1,bat,summer,1,2,4,12.0
+Port Alsworth,0.1,bat,winter,1,2,3,12.0
+Port Alsworth,0.1,charge,summer,1,1,2,4.0
+Port Alsworth,0.1,charge,winter,1,2,3,8.0
+Port Alsworth,0.25,bat,summer,2,4,8,24.0
+Port Alsworth,0.25,bat,winter,2,3,8,24.0
+Port Alsworth,0.25,charge,summer,2,3,6,16.0
+Port Alsworth,0.25,charge,winter,2,3,8,24.0
+Port Alsworth,0.5,bat,summer,4,8,16,48.0
+Port Alsworth,0.5,bat,winter,4,6,16,48.0
+Port Alsworth,0.5,charge,summer,4,6,16,36.0
+Port Alsworth,0.5,charge,winter,4,6,16,48.0
+Rampart,0.1,bat,summer,1,1,3,8.0
+Rampart,0.1,bat,winter,1,2,4,12.0
+Rampart,0.1,charge,summer,1,1,1,2.0
+Rampart,0.1,charge,winter,1,2,4,12.0
+Rampart,0.25,bat,summer,2,3,6,24.0
+Rampart,0.25,bat,winter,2,4,12,36.0
+Rampart,0.25,charge,summer,1,2,4,8.0
+Rampart,0.25,charge,winter,2,4,12,36.0
+Rampart,0.5,bat,summer,3,6,12,36.0
+Rampart,0.5,bat,winter,4,8,24,inf
+Rampart,0.5,charge,summer,2,4,8,24.0
+Rampart,0.5,charge,winter,4,8,24,inf
+Red Devil,0.1,bat,summer,1,1,3,8.0
+Red Devil,0.1,bat,winter,1,2,4,12.0
+Red Devil,0.1,charge,summer,1,1,2,3.0
+Red Devil,0.1,charge,winter,1,2,4,12.0
+Red Devil,0.25,bat,summer,2,3,6,24.0
+Red Devil,0.25,bat,winter,3,4,12,36.0
+Red Devil,0.25,charge,summer,2,2,6,12.0
+Red Devil,0.25,charge,winter,3,4,12,36.0
+Red Devil,0.5,bat,summer,3,6,12,36.0
+Red Devil,0.5,bat,winter,6,8,24,inf
+Red Devil,0.5,charge,summer,3,4,12,36.0
+Red Devil,0.5,charge,winter,6,8,24,inf
+Ruby,0.1,bat,summer,1,1,3,8.0
+Ruby,0.1,bat,winter,1,2,4,12.0
+Ruby,0.1,charge,summer,1,1,2,3.0
+Ruby,0.1,charge,winter,1,2,4,12.0
+Ruby,0.25,bat,summer,2,3,6,16.0
+Ruby,0.25,bat,winter,2,4,12,36.0
+Ruby,0.25,charge,summer,1,2,4,12.0
+Ruby,0.25,charge,winter,2,4,8,24.0
+Ruby,0.5,bat,summer,3,6,12,36.0
+Ruby,0.5,bat,winter,4,8,24,inf
+Ruby,0.5,charge,summer,3,4,12,24.0
+Ruby,0.5,charge,winter,4,8,24,48.0
+Russian Mission,0.1,bat,summer,1,1,3,8.0
+Russian Mission,0.1,bat,winter,1,2,4,12.0
+Russian Mission,0.1,charge,summer,1,1,2,3.0
+Russian Mission,0.1,charge,winter,1,2,3,8.0
+Russian Mission,0.25,bat,summer,2,3,6,24.0
+Russian Mission,0.25,bat,winter,2,3,8,24.0
+Russian Mission,0.25,charge,summer,1,2,6,12.0
+Russian Mission,0.25,charge,winter,2,3,8,24.0
+Russian Mission,0.5,bat,summer,3,6,12,36.0
+Russian Mission,0.5,bat,winter,4,6,16,48.0
+Russian Mission,0.5,charge,summer,3,4,12,36.0
+Russian Mission,0.5,charge,winter,4,6,16,48.0
+Scammon Bay,0.1,bat,summer,1,1,3,8.0
+Scammon Bay,0.1,bat,winter,1,2,4,12.0
+Scammon Bay,0.1,charge,summer,1,1,2,3.0
+Scammon Bay,0.1,charge,winter,1,2,4,12.0
+Scammon Bay,0.25,bat,summer,2,2,6,16.0
+Scammon Bay,0.25,bat,winter,2,4,12,36.0
+Scammon Bay,0.25,charge,summer,1,2,4,12.0
+Scammon Bay,0.25,charge,winter,2,4,12,36.0
+Scammon Bay,0.5,bat,summer,3,4,12,36.0
+Scammon Bay,0.5,bat,winter,4,8,24,inf
+Scammon Bay,0.5,charge,summer,2,4,12,24.0
+Scammon Bay,0.5,charge,winter,4,8,24,inf
+Shishmaref,0.1,bat,summer,1,1,3,8.0
+Shishmaref,0.1,bat,winter,1,2,4,12.0
+Shishmaref,0.1,charge,summer,1,1,2,3.0
+Shishmaref,0.1,charge,winter,1,2,3,12.0
+Shishmaref,0.25,bat,summer,2,3,6,24.0
+Shishmaref,0.25,bat,winter,2,3,8,24.0
+Shishmaref,0.25,charge,summer,1,2,4,12.0
+Shishmaref,0.25,charge,winter,2,3,8,24.0
+Shishmaref,0.5,bat,summer,3,6,12,36.0
+Shishmaref,0.5,bat,winter,3,6,16,48.0
+Shishmaref,0.5,charge,summer,2,4,12,36.0
+Shishmaref,0.5,charge,winter,3,6,16,48.0
+Slana,0.1,bat,summer,1,1,3,8.0
+Slana,0.1,bat,winter,1,2,4,12.0
+Slana,0.1,charge,summer,1,1,2,2.0
+Slana,0.1,charge,winter,1,2,3,8.0
+Slana,0.25,bat,summer,2,3,6,24.0
+Slana,0.25,bat,winter,2,3,8,24.0
+Slana,0.25,charge,summer,2,2,4,8.0
+Slana,0.25,charge,winter,2,3,8,24.0
+Slana,0.5,bat,summer,3,6,12,36.0
+Slana,0.5,bat,winter,4,6,16,48.0
+Slana,0.5,charge,summer,3,4,12,24.0
+Slana,0.5,charge,winter,4,6,16,48.0
+Sleetmute,0.1,bat,summer,1,1,3,8.0
+Sleetmute,0.1,bat,winter,1,2,4,12.0
+Sleetmute,0.1,charge,summer,1,1,2,3.0
+Sleetmute,0.1,charge,winter,1,2,4,12.0
+Sleetmute,0.25,bat,summer,2,3,6,24.0
+Sleetmute,0.25,bat,winter,3,4,12,36.0
+Sleetmute,0.25,charge,summer,2,2,6,12.0
+Sleetmute,0.25,charge,winter,2,4,12,36.0
+Sleetmute,0.5,bat,summer,3,6,12,36.0
+Sleetmute,0.5,bat,winter,6,8,24,inf
+Sleetmute,0.5,charge,summer,3,4,12,36.0
+Sleetmute,0.5,charge,winter,4,8,24,inf
+Stony River,0.1,bat,summer,1,1,3,8.0
+Stony River,0.1,bat,winter,1,2,4,12.0
+Stony River,0.1,charge,summer,1,1,2,3.0
+Stony River,0.1,charge,winter,1,2,4,12.0
+Stony River,0.25,bat,summer,2,3,6,24.0
+Stony River,0.25,bat,winter,3,4,12,36.0
+Stony River,0.25,charge,summer,1,2,4,12.0
+Stony River,0.25,charge,winter,3,4,12,24.0
+Stony River,0.5,bat,summer,3,6,12,36.0
+Stony River,0.5,bat,winter,6,8,24,inf
+Stony River,0.5,charge,summer,3,4,12,24.0
+Stony River,0.5,charge,winter,6,8,24,inf
+Takotna,0.1,bat,summer,1,1,3,8.0
+Takotna,0.1,bat,winter,1,2,4,12.0
+Takotna,0.1,charge,summer,1,1,2,3.0
+Takotna,0.1,charge,winter,1,2,3,12.0
+Takotna,0.25,bat,summer,2,3,6,24.0
+Takotna,0.25,bat,winter,2,4,12,36.0
+Takotna,0.25,charge,summer,2,2,6,12.0
+Takotna,0.25,charge,winter,2,4,8,24.0
+Takotna,0.5,bat,summer,3,6,12,36.0
+Takotna,0.5,bat,winter,4,8,24,inf
+Takotna,0.5,charge,summer,3,4,12,36.0
+Takotna,0.5,charge,winter,4,8,16,48.0
+Teller,0.1,bat,summer,1,1,3,8.0
+Teller,0.1,bat,winter,1,2,4,12.0
+Teller,0.1,charge,summer,1,1,2,3.0
+Teller,0.1,charge,winter,1,2,3,12.0
+Teller,0.25,bat,summer,2,3,6,24.0
+Teller,0.25,bat,winter,2,4,12,36.0
+Teller,0.25,charge,summer,1,2,6,12.0
+Teller,0.25,charge,winter,2,3,8,24.0
+Teller,0.5,bat,summer,3,6,12,36.0
+Teller,0.5,bat,winter,4,8,24,inf
+Teller,0.5,charge,summer,2,4,12,36.0
+Teller,0.5,charge,winter,4,6,16,48.0
+Togiak,0.1,bat,summer,1,2,3,12.0
+Togiak,0.1,bat,winter,1,2,3,12.0
+Togiak,0.1,charge,summer,1,1,2,4.0
+Togiak,0.1,charge,winter,1,1,3,8.0
+Togiak,0.25,bat,summer,2,3,8,24.0
+Togiak,0.25,bat,winter,2,3,8,24.0
+Togiak,0.25,charge,summer,2,3,6,16.0
+Togiak,0.25,charge,winter,2,3,8,24.0
+Togiak,0.5,bat,summer,4,6,16,48.0
+Togiak,0.5,bat,winter,3,6,16,48.0
+Togiak,0.5,charge,summer,3,6,16,36.0
+Togiak,0.5,charge,winter,3,6,16,48.0
+Upper Kalskag,0.1,bat,summer,1,1,3,8.0
+Upper Kalskag,0.1,bat,winter,1,2,4,12.0
+Upper Kalskag,0.1,charge,summer,1,1,2,3.0
+Upper Kalskag,0.1,charge,winter,1,2,3,12.0
+Upper Kalskag,0.25,bat,summer,2,3,6,16.0
+Upper Kalskag,0.25,bat,winter,2,4,12,24.0
+Upper Kalskag,0.25,charge,summer,1,2,4,12.0
+Upper Kalskag,0.25,charge,winter,2,3,8,24.0
+Upper Kalskag,0.5,bat,summer,3,6,12,36.0
+Upper Kalskag,0.5,bat,winter,4,8,24,48.0
+Upper Kalskag,0.5,charge,summer,2,4,12,24.0
+Upper Kalskag,0.5,charge,winter,4,6,16,48.0
+Wainwright,0.1,bat,summer,1,1,3,8.0
+Wainwright,0.1,bat,winter,1,2,4,12.0
+Wainwright,0.1,charge,summer,1,1,2,3.0
+Wainwright,0.1,charge,winter,1,2,4,12.0
+Wainwright,0.25,bat,summer,2,3,8,24.0
+Wainwright,0.25,bat,winter,2,3,8,24.0
+Wainwright,0.25,charge,summer,1,2,6,12.0
+Wainwright,0.25,charge,winter,2,3,8,24.0
+Wainwright,0.5,bat,summer,3,6,16,36.0
+Wainwright,0.5,bat,winter,3,6,16,48.0
+Wainwright,0.5,charge,summer,2,4,12,36.0
+Wainwright,0.5,charge,winter,3,6,16,48.0
+Wales,0.1,bat,summer,1,1,3,8.0
+Wales,0.1,bat,winter,1,2,4,12.0
+Wales,0.1,charge,summer,1,1,2,2.0
+Wales,0.1,charge,winter,1,2,4,12.0
+Wales,0.25,bat,summer,2,3,6,24.0
+Wales,0.25,bat,winter,2,4,12,24.0
+Wales,0.25,charge,summer,1,2,4,12.0
+Wales,0.25,charge,winter,2,3,8,24.0
+Wales,0.5,bat,summer,3,6,12,36.0
+Wales,0.5,bat,winter,4,8,24,48.0
+Wales,0.5,charge,summer,2,4,12,24.0
+Wales,0.5,charge,winter,4,6,16,48.0
+Whale Pass,0.1,bat,summer,1,2,4,12.0
+Whale Pass,0.1,bat,winter,1,1,3,8.0
+Whale Pass,0.1,charge,summer,1,2,2,6.0
+Whale Pass,0.1,charge,winter,1,1,3,8.0
+Whale Pass,0.25,bat,summer,2,3,12,36.0
+Whale Pass,0.25,bat,winter,2,3,8,24.0
+Whale Pass,0.25,charge,summer,2,3,8,24.0
+Whale Pass,0.25,charge,winter,2,3,8,24.0
+Whale Pass,0.5,bat,summer,4,6,24,inf
+Whale Pass,0.5,bat,winter,3,6,16,48.0
+Whale Pass,0.5,charge,summer,3,6,16,48.0
+Whale Pass,0.5,charge,winter,3,6,16,36.0
+White Mountain,0.1,bat,summer,1,1,3,8.0
+White Mountain,0.1,bat,winter,1,2,4,12.0
+White Mountain,0.1,charge,summer,1,1,2,3.0
+White Mountain,0.1,charge,winter,1,2,4,12.0
+White Mountain,0.25,bat,summer,2,3,6,24.0
+White Mountain,0.25,bat,winter,2,4,8,24.0
+White Mountain,0.25,charge,summer,1,2,4,12.0
+White Mountain,0.25,charge,winter,2,4,8,24.0
+White Mountain,0.5,bat,summer,3,6,12,36.0
+White Mountain,0.5,bat,winter,4,8,16,48.0
+White Mountain,0.5,charge,summer,2,4,12,24.0
+White Mountain,0.5,charge,winter,4,8,16,48.0
+Yakutat,0.1,bat,summer,1,2,3,12.0
+Yakutat,0.1,bat,winter,1,1,3,8.0
+Yakutat,0.1,charge,summer,1,1,2,4.0
+Yakutat,0.1,charge,winter,1,1,3,8.0
+Yakutat,0.25,bat,summer,2,3,8,24.0
+Yakutat,0.25,bat,winter,2,3,8,24.0
+Yakutat,0.25,charge,summer,2,3,6,16.0
+Yakutat,0.25,charge,winter,2,3,8,24.0
+Yakutat,0.5,bat,summer,3,6,16,48.0
+Yakutat,0.5,bat,winter,3,6,16,48.0
+Yakutat,0.5,charge,summer,3,6,12,36.0
+Yakutat,0.5,charge,winter,3,6,16,48.0

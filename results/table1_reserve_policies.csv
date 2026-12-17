@@ -1,0 +1,17 @@
+Option,Reserve floor,Fuel saving (%),Fleet saving (k gal/yr),Summer 24 h (%),Winter 4 h (%),Winter 8 h (%)
+2x/2h,No floor (dispatch of [21]),19.9,1465,5.2,0.2,3.6
+2x/2h,20% all year,19.5,1441,9.0,1.0,6.2
+2x/2h,40% all year,19.1,1408,14.6,5.5,9.2
+2x/2h,60% all year,18.6,1373,20.9,52.4,13.1
+2x/2h,100% all year,18.2,1329,34.0,100.0,37.4
+2x/2h,"90% Nov–Mar, none Apr–Oct",19.6,1443,5.2,99.8,27.7
+2x/2h,"90% Nov–Mar, 40% Apr–Oct",18.9,1395,14.6,99.8,27.7
+2x/2h,"90% Nov–Mar, 60% Apr–Oct",18.5,1365,20.9,99.8,27.7
+3x/4h,No floor (dispatch of [21]),28.6,2073,39.4,2.7,6.9
+3x/4h,20% all year,27.7,2009,60.2,9.5,14.7
+3x/4h,40% all year,26.6,1933,79.5,96.0,28.5
+3x/4h,60% all year,25.3,1843,89.3,100.0,78.9
+3x/4h,100% all year,22.9,1658,97.8,100.0,100.0
+3x/4h,"90% Nov–Mar, none Apr–Oct",27.4,1997,39.4,100.0,100.0
+3x/4h,"90% Nov–Mar, 40% Apr–Oct",25.9,1883,79.5,100.0,100.0
+3x/4h,"90% Nov–Mar, 60% Apr–Oct",24.9,1811,89.3,100.0,100.0
